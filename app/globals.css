@@ -2,25 +2,99 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #182428;
+  --surface: #f7fafa;
+  --surface-alt: #f0f6f6;
+  --border-subtle: #e1ecee;
+
+  /* Official Smile Craft Dental Clinic logo colors */
+  --brand-teal: #0890a0;
+  --brand-teal-deep: #066e7b;
+  --brand-teal-dark: #05525c;
+  --brand-teal-soft: #edf7f8;
+  --brand-teal-border: #cde4e7;
+
+  --brand-green: #68a818;
+  --brand-green-deep: #4b7a10;
+  --brand-green-soft: #f2f8ea;
+  --brand-green-border: #d9eab9;
+
+  --brand-charcoal: #384044;
+  --brand-muted: #526166;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-brand-teal: var(--brand-teal);
+  --color-brand-teal-deep: var(--brand-teal-deep);
+  --color-brand-teal-dark: var(--brand-teal-dark);
+  --color-brand-teal-soft: var(--brand-teal-soft);
+  --color-brand-green: var(--brand-green);
+  --color-brand-green-deep: var(--brand-green-deep);
+  --color-brand-green-soft: var(--brand-green-soft);
+  --color-brand-charcoal: var(--brand-charcoal);
+  --color-brand-muted: var(--brand-muted);
+
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", Arial, sans-serif;
+  --font-serif: var(--font-fraunces), "Fraunces", Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+/* Signature Smile Craft brand utilities */
+.bg-brand-gradient {
+  background-image: linear-gradient(135deg, #0890a0 0%, #379d5e 56%, #68a818 100%);
+}
+
+.bg-brand-gradient-hover:hover {
+  background-image: linear-gradient(135deg, #067886 0%, #2f8b52 56%, #579012 100%);
+}
+
+.text-brand-gradient {
+  background-image: linear-gradient(125deg, #0890a0 10%, #2f9b64 58%, #68a818 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-hero-wash {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(ellipse 60% 55% at 88% 12%, rgba(8, 144, 160, 0.085) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 45% at 8% 85%, rgba(104, 168, 24, 0.075) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 35% at 50% 50%, rgba(8, 144, 160, 0.03) 0%, transparent 70%);
+}
+
+.shadow-soft {
+  box-shadow: 0 12px 36px -16px rgba(8, 82, 92, 0.14), 0 2px 6px -1px rgba(24, 36, 40, 0.04);
+}
+
+.shadow-card {
+  box-shadow: 0 1px 2px rgba(24, 36, 40, 0.04), 0 8px 24px -18px rgba(8, 82, 92, 0.16);
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 2px solid var(--brand-teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

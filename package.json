@@ -9,9 +9,24 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@hookform/resolvers": "^7.0.25",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/nodemailer": "^8.0.2",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.12.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^15.0.3",
+    "jose": "^6.3.1",
+    "lucide-react": "^1.95.0",
+    "mongoose": "^9.13.6",
     "next": "16.5.3",
+    "nodemailer": "^11.1.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-hook-form": "^7.94.0",
+    "recharts": "^3.11.3",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
