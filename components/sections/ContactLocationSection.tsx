@@ -28,10 +28,10 @@ export function ContactLocationSection({
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {showHeader && (
           <FadeInView className="mx-auto mb-14 max-w-2xl text-center">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand-teal-deep">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#d4e7ea] bg-surface px-4 py-1.5 text-[11.5px] font-bold uppercase tracking-[0.16em] text-brand-teal-deep">
               Contact &amp; Location
-            </p>
-            <h2 className="font-serif mt-3 text-3xl font-medium leading-tight tracking-[-0.015em] text-foreground sm:text-4xl">
+            </span>
+            <h2 className="mt-4 text-3xl font-extrabold leading-[1.15] tracking-[-0.025em] text-foreground sm:text-4xl lg:text-[2.6rem]">
               Visit Smile Craft Dental Clinic
             </h2>
             <p className="mt-4 text-[15.5px] leading-relaxed text-brand-muted">
@@ -44,7 +44,7 @@ export function ContactLocationSection({
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
           {/* Contact Details Card */}
           <FadeInView className="lg:col-span-5">
-            <div className="flex h-full flex-col justify-between rounded-[24px] border border-[#dfecef] bg-surface p-7 sm:p-8">
+            <div className="flex h-full flex-col justify-between rounded-[28px] border border-[#dcebed] bg-surface p-7 shadow-card sm:p-8">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-brand-teal-deep shadow-sm ring-1 ring-[#dfecef]">
@@ -146,7 +146,7 @@ export function ContactLocationSection({
 
           {/* Google Maps Embed */}
           <FadeInView delay={0.08} className="lg:col-span-7">
-            <div className="relative h-full min-h-[380px] overflow-hidden rounded-[24px] border border-[#dfecef] bg-surface shadow-card">
+            <div className="relative h-full min-h-[380px] overflow-hidden rounded-[28px] border border-[#dcebed] bg-surface shadow-card">
               <iframe
                 title="Smile Craft Dental Clinic location on Google Maps"
                 src={settings.googleMapsEmbedUrl}

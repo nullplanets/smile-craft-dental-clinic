@@ -157,7 +157,7 @@ export default function AdminDoctorsPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="font-serif text-3xl font-medium text-foreground">
+          <h1 className="text-3xl font-bold tracking-[-0.025em] text-foreground">
             Doctors Management
           </h1>
           <p className="mt-1 text-sm text-brand-muted">
@@ -216,7 +216,7 @@ export default function AdminDoctorsPage() {
                   )}
                 </div>
                 <div className="min-w-0 flex-1">
-                  <h3 className="font-serif text-xl font-medium text-foreground">
+                  <h3 className="text-xl font-bold tracking-[-0.015em] text-foreground">
                     {d.name}
                   </h3>
                   <p className="text-xs font-semibold text-brand-green-deep">
@@ -295,7 +295,7 @@ export default function AdminDoctorsPage() {
             className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-[24px] bg-white p-6 shadow-2xl sm:p-7"
           >
             <div className="flex items-center justify-between border-b border-[#eaf2f3] pb-4">
-              <h2 className="font-serif text-2xl font-medium">
+              <h2 className="text-2xl font-bold tracking-[-0.02em]">
                 {editing._id ? `Edit ${editing.name}` : "Add Doctor Profile"}
               </h2>
               <button

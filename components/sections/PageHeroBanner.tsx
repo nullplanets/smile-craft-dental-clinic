@@ -13,11 +13,15 @@ export function PageHeroBanner({
   breadcrumbLabel: string;
 }) {
   return (
-    <section className="bg-hero-wash border-b border-[#e4eff0]">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+    <section className="bg-hero-wash relative overflow-hidden border-b border-[#e2edef]">
+      <div
+        aria-hidden="true"
+        className="bg-subtle-grid pointer-events-none absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_75%_80%_at_50%_50%,#000_20%,transparent_80%)]"
+      />
+      <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
         <nav
           aria-label="Breadcrumb"
-          className="mb-5 flex items-center gap-1.5 text-xs font-medium text-brand-muted"
+          className="mb-5 flex items-center gap-1.5 text-xs font-semibold text-brand-muted"
         >
           <Link href="/" className="hover:text-brand-teal-deep transition-colors">
             Home
@@ -25,13 +29,13 @@ export function PageHeroBanner({
           <ChevronRight className="h-3.5 w-3.5 text-[#9eb4b8]" />
           <span className="text-brand-teal-deep">{breadcrumbLabel}</span>
         </nav>
-        <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand-green-deep">
+        <span className="inline-flex items-center gap-2 rounded-full border border-[#d6e8b5] bg-brand-green-soft px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-brand-green-deep">
           {eyebrow}
-        </p>
-        <h1 className="font-serif mt-2.5 max-w-3xl text-3xl font-medium leading-tight tracking-[-0.015em] text-foreground sm:text-5xl">
+        </span>
+        <h1 className="mt-4 max-w-3xl text-3xl font-extrabold leading-[1.12] tracking-[-0.025em] text-foreground sm:text-5xl">
           {title}
         </h1>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-brand-muted sm:text-[17px]">
+        <p className="mt-4 max-w-2xl text-base font-normal leading-relaxed text-brand-muted sm:text-[17px]">
           {description}
         </p>
       </div>

@@ -1,20 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import { Manrope } from "next/font/google";
 import "./globals.css";
 import { AppMotionProvider } from "@/components/ui/MotionPrimitives";
 import { CLINIC_CONSTANTS } from "@/lib/defaults";
 
-const plusJakarta = Plus_Jakarta_Sans({
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-plus-jakarta",
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-fraunces",
-  weight: ["400", "500", "600"],
+  variable: "--font-manrope",
+  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
 });
 
@@ -67,11 +60,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${plusJakarta.variable} ${fraunces.variable} antialiased`}
-    >
-      <body className="min-h-screen flex flex-col bg-background text-foreground selection:bg-brand-teal-soft selection:text-brand-teal-dark">
+    <html lang="en" className={`${manrope.variable} antialiased`}>
+      <body className="min-h-screen flex flex-col bg-background font-sans text-foreground selection:bg-brand-teal-soft selection:text-brand-teal-dark">
         <AppMotionProvider>{children}</AppMotionProvider>
       </body>
     </html>

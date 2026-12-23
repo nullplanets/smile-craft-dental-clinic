@@ -38,12 +38,12 @@ export default async function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <FadeInView className="mb-12 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand-teal-deep">
-                Clinic Gallery
-              </p>
-              <h2 className="font-serif mt-2.5 text-3xl font-medium tracking-[-0.015em] text-foreground sm:text-4xl">
-                Inside Smile Craft Dental Clinic
-              </h2>
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#d4e7ea] bg-white px-3.5 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-brand-teal-deep">
+              Clinic Gallery
+            </span>
+            <h2 className="mt-3 text-3xl font-extrabold tracking-[-0.025em] text-foreground sm:text-4xl">
+              Inside Smile Craft Dental Clinic
+            </h2>
             </div>
             <Link
               href="/gallery"

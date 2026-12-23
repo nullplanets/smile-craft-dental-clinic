@@ -135,7 +135,7 @@ export default function AdminSettingsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="font-serif text-3xl font-medium text-foreground">
+        <h1 className="text-3xl font-bold tracking-[-0.025em] text-foreground">
           Admin Settings
         </h1>
         <p className="mt-1 text-sm text-brand-muted">

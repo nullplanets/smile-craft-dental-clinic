@@ -66,11 +66,11 @@ export function SiteFooter({ settings, treatments }: SiteFooterProps) {
   const year = 2026;
 
   return (
-    <footer className="border-t border-[#deebee] bg-[#f4f9f9] pb-20 lg:pb-0">
-      {/* Subtle brand accent top hairline */}
-      <div className="bg-brand-gradient h-1 w-full" aria-hidden="true" />
+    <footer className="border-t border-[#d8e6e9] bg-[#f2f8f8] pb-20 lg:pb-0">
+      {/* Signature brand accent top hairline */}
+      <div className="bg-brand-gradient h-1.5 w-full" aria-hidden="true" />
 
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">
@@ -248,10 +248,10 @@ export function SiteFooter({ settings, treatments }: SiteFooterProps) {
 
         {/* Bottom bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-[#dde9ec] pt-6 text-xs text-brand-muted sm:flex-row">
-          <p>
+          <p className="font-medium">
             © {year} {settings.footer.copyrightText || "Smile Craft Dental Clinic. All rights reserved."}
           </p>
-          <p>
+          <p className="font-medium">
             Designed and Developed by{" "}
             <a
               href="https://nullplanets.com"

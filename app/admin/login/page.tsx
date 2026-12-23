@@ -123,7 +123,7 @@ export default function AdminLoginPage() {
           <p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-brand-teal-deep">
             Clinic Management Portal
           </p>
-          <h1 className="font-serif mt-1.5 text-2xl font-medium text-foreground">
+          <h1 className="mt-1.5 text-2xl font-bold tracking-[-0.02em] text-foreground">
             Administrator Sign In
           </h1>
         </div>

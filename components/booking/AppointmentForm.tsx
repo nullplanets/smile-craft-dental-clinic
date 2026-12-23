@@ -219,7 +219,7 @@ export function AppointmentForm({
             <span>Status: Pending Confirmation</span>
           </div>
 
-          <h2 className="font-serif mt-4 text-3xl font-medium text-foreground">
+          <h2 className="mt-4 text-3xl font-extrabold tracking-[-0.025em] text-foreground">
             Appointment Request Received
           </h2>
           <p className="mt-2.5 text-sm leading-relaxed text-brand-muted">
@@ -322,7 +322,7 @@ export function AppointmentForm({
 
       <div className="mb-7 flex items-start justify-between gap-4 border-b border-[#eaf2f3] pb-5">
         <div>
-          <h2 className="font-serif text-2xl font-medium text-foreground">
+          <h2 className="text-2xl font-bold tracking-[-0.02em] text-foreground">
             Request an Appointment
           </h2>
           <p className="mt-1 text-sm text-brand-muted">

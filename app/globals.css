@@ -2,25 +2,25 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #182428;
-  --surface: #f7fafa;
-  --surface-alt: #f0f6f6;
-  --border-subtle: #e1ecee;
+  --foreground: #142226;
+  --surface: #f6fafa;
+  --surface-alt: #eef5f6;
+  --border-subtle: #dde9ec;
 
   /* Official Smile Craft Dental Clinic logo colors */
   --brand-teal: #0890a0;
   --brand-teal-deep: #066e7b;
-  --brand-teal-dark: #05525c;
-  --brand-teal-soft: #edf7f8;
-  --brand-teal-border: #cde4e7;
+  --brand-teal-dark: #054f59;
+  --brand-teal-soft: #eaf6f8;
+  --brand-teal-border: #c9e2e6;
 
   --brand-green: #68a818;
   --brand-green-deep: #4b7a10;
-  --brand-green-soft: #f2f8ea;
-  --brand-green-border: #d9eab9;
+  --brand-green-soft: #f1f8e8;
+  --brand-green-border: #d6e8b5;
 
-  --brand-charcoal: #384044;
-  --brand-muted: #526166;
+  --brand-charcoal: #323c40;
+  --brand-muted: #536368;
 }
 
 @theme inline {
@@ -38,8 +38,8 @@
   --color-brand-charcoal: var(--brand-charcoal);
   --color-brand-muted: var(--brand-muted);
 
-  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", Arial, sans-serif;
-  --font-serif: var(--font-fraunces), "Fraunces", Georgia, serif;
+  --font-sans: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
 }
 
 html {
@@ -50,22 +50,28 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  font-family: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
   overflow-x: clip;
   text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 /* Signature Smile Craft brand utilities */
 .bg-brand-gradient {
-  background-image: linear-gradient(135deg, #0890a0 0%, #379d5e 56%, #68a818 100%);
+  background-image: linear-gradient(135deg, #0890a0 0%, #379d5e 54%, #68a818 100%);
+}
+
+.bg-brand-gradient-soft {
+  background-image: linear-gradient(135deg, rgba(8, 144, 160, 0.08) 0%, rgba(55, 157, 94, 0.06) 54%, rgba(104, 168, 24, 0.08) 100%);
 }
 
 .bg-brand-gradient-hover:hover {
-  background-image: linear-gradient(135deg, #067886 0%, #2f8b52 56%, #579012 100%);
+  background-image: linear-gradient(135deg, #067886 0%, #2f8b52 54%, #579012 100%);
 }
 
 .text-brand-gradient {
-  background-image: linear-gradient(125deg, #0890a0 10%, #2f9b64 58%, #68a818 100%);
+  background-image: linear-gradient(120deg, #0890a0 8%, #2e9a62 56%, #68a818 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -74,17 +80,43 @@ body {
 .bg-hero-wash {
   background-color: #ffffff;
   background-image:
-    radial-gradient(ellipse 60% 55% at 88% 12%, rgba(8, 144, 160, 0.085) 0%, transparent 70%),
-    radial-gradient(ellipse 50% 45% at 8% 85%, rgba(104, 168, 24, 0.075) 0%, transparent 65%),
-    radial-gradient(ellipse 40% 35% at 50% 50%, rgba(8, 144, 160, 0.03) 0%, transparent 70%);
+    radial-gradient(ellipse 58% 58% at 90% 10%, rgba(8, 144, 160, 0.09) 0%, transparent 68%),
+    radial-gradient(ellipse 52% 48% at 6% 88%, rgba(104, 168, 24, 0.08) 0%, transparent 64%),
+    radial-gradient(ellipse 40% 35% at 50% 45%, rgba(8, 144, 160, 0.025) 0%, transparent 72%);
+}
+
+.bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(8, 144, 160, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(8, 144, 160, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
 }
 
 .shadow-soft {
-  box-shadow: 0 12px 36px -16px rgba(8, 82, 92, 0.14), 0 2px 6px -1px rgba(24, 36, 40, 0.04);
+  box-shadow:
+    0 20px 48px -22px rgba(8, 82, 92, 0.18),
+    0 4px 12px -4px rgba(20, 34, 38, 0.05);
 }
 
 .shadow-card {
-  box-shadow: 0 1px 2px rgba(24, 36, 40, 0.04), 0 8px 24px -18px rgba(8, 82, 92, 0.16);
+  box-shadow:
+    0 1px 2px rgba(20, 34, 38, 0.04),
+    0 10px 28px -20px rgba(8, 82, 92, 0.16);
+}
+
+.shadow-brand-glow {
+  box-shadow:
+    0 14px 32px -12px rgba(8, 144, 160, 0.45),
+    0 6px 16px -8px rgba(104, 168, 24, 0.25);
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 /* Focus visibility */

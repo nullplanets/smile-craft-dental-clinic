@@ -24,7 +24,7 @@ export default async function PrivacyPolicyPage() {
       <section className="bg-white py-16 lg:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 space-y-8 text-[15px] leading-relaxed text-brand-muted">
           <div>
-            <h2 className="font-serif text-2xl font-medium text-foreground">
+            <h2 className="text-2xl font-bold tracking-[-0.02em] text-foreground">
               1. Information We Collect
             </h2>
             <p className="mt-3">
@@ -37,7 +37,7 @@ export default async function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-2xl font-medium text-foreground">
+            <h2 className="text-2xl font-bold tracking-[-0.02em] text-foreground">
               2. How We Use Your Information
             </h2>
             <p className="mt-3">
@@ -48,7 +48,7 @@ export default async function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-2xl font-medium text-foreground">
+            <h2 className="text-2xl font-bold tracking-[-0.02em] text-foreground">
               3. Notifications &amp; Third-Party Services
             </h2>
             <p className="mt-3">
@@ -61,7 +61,7 @@ export default async function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-2xl font-medium text-foreground">
+            <h2 className="text-2xl font-bold tracking-[-0.02em] text-foreground">
               4. Data Security
             </h2>
             <p className="mt-3">
@@ -75,7 +75,7 @@ export default async function PrivacyPolicyPage() {
           </div>
 
           <div>
-            <h2 className="font-serif text-2xl font-medium text-foreground">
+            <h2 className="text-2xl font-bold tracking-[-0.02em] text-foreground">
               5. Contact Us Regarding Your Data
             </h2>
             <p className="mt-3">

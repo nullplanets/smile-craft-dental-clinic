@@ -168,7 +168,7 @@ export default function AdminTreatmentsPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="font-serif text-3xl font-medium text-foreground">
+          <h1 className="text-3xl font-bold tracking-[-0.025em] text-foreground">
             Treatments &amp; Services
           </h1>
           <p className="mt-1 text-sm text-brand-muted">
@@ -298,7 +298,7 @@ export default function AdminTreatmentsPage() {
             className="max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-[24px] bg-white p-6 shadow-2xl sm:p-8"
           >
             <div className="flex items-center justify-between border-b border-[#eaf2f3] pb-4">
-              <h2 className="font-serif text-2xl font-medium">
+              <h2 className="text-2xl font-bold tracking-[-0.02em]">
                 {editing._id ? `Edit ${editing.title}` : "Add New Treatment"}
               </h2>
               <button
