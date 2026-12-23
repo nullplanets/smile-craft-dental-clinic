@@ -59,7 +59,7 @@ export default async function BookAppointmentPage() {
             {/* Info Sidebar */}
             <aside className="lg:col-span-4 space-y-5">
               <div className="rounded-[24px] border border-[#dfecef] bg-white p-6 shadow-card">
-                <h2 className="font-serif text-xl font-medium text-foreground">
+                <h2 className="text-xl font-bold tracking-[-0.015em] text-foreground">
                   Clinic Information
                 </h2>
                 <div className="mt-5 space-y-5 text-sm">

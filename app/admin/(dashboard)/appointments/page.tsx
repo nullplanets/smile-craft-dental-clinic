@@ -181,7 +181,7 @@ export default function AdminAppointmentsPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="font-serif text-3xl font-medium text-foreground">
+          <h1 className="text-3xl font-bold tracking-[-0.025em] text-foreground">
             Appointments
           </h1>
           <p className="mt-1 text-sm text-brand-muted">
@@ -384,7 +384,7 @@ export default function AdminAppointmentsPage() {
                 <p className="font-mono text-xs font-semibold text-brand-teal-deep">
                   {selected.appointmentId}
                 </p>
-                <h2 className="font-serif mt-0.5 text-2xl font-medium text-foreground">
+                <h2 className="mt-0.5 text-2xl font-bold tracking-[-0.02em] text-foreground">
                   {selected.patientName}
                 </h2>
                 <p className="text-xs text-brand-muted">

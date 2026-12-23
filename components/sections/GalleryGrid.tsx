@@ -65,7 +65,7 @@ export function GalleryGrid({
         <span className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-brand-teal shadow-sm ring-1 ring-[#dfecef]">
           <Camera className="h-6 w-6" />
         </span>
-        <h3 className="font-serif text-2xl font-medium text-foreground">
+        <h3 className="text-2xl font-bold tracking-[-0.02em] text-foreground">
           Authentic Clinic Photographs Coming Soon
         </h3>
         <p className="mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-brand-muted">
@@ -119,7 +119,7 @@ export function GalleryGrid({
             key={item._id}
             type="button"
             onClick={() => setLightboxIndex(idx)}
-            className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-[#e0ecef] bg-white text-left shadow-card transition-all hover:shadow-[0_18px_38px_-18px_rgba(8,82,92,0.28)]"
+            className="group relative block w-full break-inside-avoid overflow-hidden rounded-[22px] border border-[#dfecef] bg-white text-left shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brand-teal/35 hover:shadow-[0_22px_46px_-22px_rgba(8,82,92,0.28)]"
           >
             <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-alt">
               <Image
@@ -138,7 +138,7 @@ export function GalleryGrid({
               <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-teal-deep">
                 {item.category}
               </p>
-              <h3 className="mt-1 text-sm font-semibold text-foreground">
+              <h3 className="mt-1 text-[15px] font-bold tracking-[-0.01em] text-foreground">
                 {item.title}
               </h3>
               {item.description && (

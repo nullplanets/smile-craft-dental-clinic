@@ -120,7 +120,7 @@ async function TreatmentDetailContent({
               <span className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-teal-soft to-brand-green-soft text-brand-teal-deep ring-1 ring-[#d4e7ea]">
                 <DynamicIcon name={treatment.icon} className="h-6 w-6" />
               </span>
-              <h1 className="font-serif text-3xl font-medium leading-tight tracking-[-0.015em] text-foreground sm:text-5xl">
+              <h1 className="text-3xl font-extrabold leading-[1.14] tracking-[-0.025em] text-foreground sm:text-5xl">
                 {treatment.title}
               </h1>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-brand-muted sm:text-[17.5px]">
@@ -172,7 +172,7 @@ async function TreatmentDetailContent({
             <div className="lg:col-span-8 space-y-10">
               {/* Overview */}
               <div>
-                <h2 className="font-serif text-2xl font-medium text-foreground sm:text-3xl">
+                <h2 className="text-2xl font-bold tracking-[-0.02em] text-foreground sm:text-3xl">
                   About {treatment.title}
                 </h2>
                 <p className="mt-4 whitespace-pre-line text-[15.5px] leading-relaxed text-brand-muted">
@@ -183,7 +183,7 @@ async function TreatmentDetailContent({
               {/* Benefits */}
               {treatment.benefits.length > 0 && (
                 <div className="rounded-3xl border border-[#dfecef] bg-surface/75 p-6 sm:p-8">
-                  <h2 className="font-serif text-2xl font-medium text-foreground">
+                  <h2 className="text-2xl font-bold tracking-[-0.02em] text-foreground">
                     Key Benefits
                   </h2>
                   <ul className="mt-5 grid grid-cols-1 gap-3.5 sm:grid-cols-2">
@@ -222,7 +222,7 @@ async function TreatmentDetailContent({
               {/* FAQs */}
               {treatment.faqs.length > 0 && (
                 <div>
-                  <h2 className="font-serif mb-5 text-2xl font-medium text-foreground sm:text-3xl">
+                  <h2 className="mb-5 text-2xl font-bold tracking-[-0.02em] text-foreground sm:text-3xl">
                     Frequently Asked Questions
                   </h2>
                   <TreatmentFaqAccordion faqs={treatment.faqs} />
@@ -234,7 +234,7 @@ async function TreatmentDetailContent({
             <aside className="lg:col-span-4 space-y-6">
               <div className="sticky top-24 space-y-6">
                 <div className="rounded-3xl border border-[#d6e9ec] bg-gradient-to-br from-[#f2fafb] to-[#f4f9ec] p-6 sm:p-7">
-                  <h3 className="font-serif text-2xl font-medium text-foreground">
+                  <h3 className="text-2xl font-bold tracking-[-0.02em] text-foreground">
                     Schedule a Consultation
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-brand-muted">

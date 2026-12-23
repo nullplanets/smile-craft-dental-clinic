@@ -87,11 +87,11 @@ export function SiteHeader({
       className={cn(
         "sticky top-0 z-50 w-full transition-all duration-300",
         scrolled
-          ? "bg-white/95 backdrop-blur-md border-b border-[#e3edf0] shadow-[0_6px_28px_-16px_rgba(8,82,92,0.16)]"
-          : "bg-white/85 backdrop-blur-sm border-b border-transparent"
+          ? "bg-white/95 backdrop-blur-lg border-b border-[#dde9ec] shadow-[0_8px_32px_-18px_rgba(8,82,92,0.18)]"
+          : "bg-white/90 backdrop-blur-sm border-b border-[#eef4f5]/60"
       )}
     >
-      <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-[78px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Brand Logo */}
         <Link
           href="/"
@@ -126,7 +126,7 @@ export function SiteHeader({
                   aria-expanded={dropdownOpen}
                   aria-haspopup="menu"
                   className={cn(
-                    "inline-flex items-center gap-1 rounded-full px-3.5 py-2 text-[14.5px] font-medium transition-colors",
+                    "inline-flex items-center gap-1 rounded-full px-4 py-2 text-[14px] font-semibold tracking-[-0.01em] transition-all",
                     isActive(link.href)
                       ? "text-brand-teal-deep bg-brand-teal-soft"
                       : "text-brand-charcoal hover:text-brand-teal-deep hover:bg-[#f4f9fa]"
@@ -151,7 +151,7 @@ export function SiteHeader({
                       role="menu"
                       className="absolute left-1/2 top-full z-50 w-[520px] -translate-x-1/2 pt-2"
                     >
-                      <div className="rounded-2xl border border-[#dfecef] bg-white p-3 shadow-[0_24px_60px_-20px_rgba(8,82,92,0.22)]">
+                  <div className="rounded-2xl border border-[#dbecef] bg-white p-3.5 shadow-[0_28px_64px_-22px_rgba(8,82,92,0.24)]">
                         <div className="mb-2 flex items-center justify-between border-b border-[#eef5f6] px-3 pb-2.5">
                           <span className="text-xs font-semibold uppercase tracking-[0.12em] text-brand-teal-deep">
                             Treatments &amp; Services
@@ -188,7 +188,7 @@ export function SiteHeader({
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "rounded-full px-3.5 py-2 text-[14.5px] font-medium transition-colors",
+                  "rounded-full px-4 py-2 text-[14px] font-semibold tracking-[-0.01em] transition-all",
                   isActive(link.href)
                     ? "text-brand-teal-deep bg-brand-teal-soft"
                     : "text-brand-charcoal hover:text-brand-teal-deep hover:bg-[#f4f9fa]"
@@ -204,7 +204,7 @@ export function SiteHeader({
         <div className="hidden lg:flex items-center gap-3">
           <a
             href={`tel:${phone}`}
-            className="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-medium text-brand-charcoal transition-colors hover:text-brand-teal-deep"
+            className="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-[13.5px] font-semibold text-brand-charcoal transition-colors hover:text-brand-teal-deep"
             aria-label={`Call ${phone}`}
           >
             <Phone className="h-4 w-4 text-brand-teal" />
@@ -212,7 +212,7 @@ export function SiteHeader({
           </a>
           <Link
             href="/book-appointment"
-            className="bg-brand-gradient bg-brand-gradient-hover inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white shadow-[0_8px_20px_-8px_rgba(8,144,160,0.55)] transition-all hover:-translate-y-0.5 hover:shadow-[0_12px_24px_-8px_rgba(8,144,160,0.6)]"
+            className="bg-brand-gradient bg-brand-gradient-hover shadow-brand-glow inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13.5px] font-bold text-white transition-all hover:-translate-y-0.5 active:scale-[0.98]"
           >
             <CalendarCheck className="h-4 w-4" />
             <span>Book Appointment</span>
